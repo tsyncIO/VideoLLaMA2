@@ -19,6 +19,21 @@ temp*/
 .idea
 *.swp
 
+# Local Python environments
+venv/
+ENV/
+.env/
+
+# Video and media files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Sensitive files
+HF_TOKEN
+
 # Other
 .DS_Store
 3rd_parties
